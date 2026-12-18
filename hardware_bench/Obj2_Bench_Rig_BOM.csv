@@ -1,0 +1,13 @@
+Item_No,Component,Model_Part,Qty,Interface,Approx_INR_Each,Approx_INR_Total,Indian_Suppliers,Verification_Target
+1,Microcontroller Dev Board,ESP32-C3 SuperMini (RISC-V Wi-Fi/BLE 5.0),1,USB-C / I2C / SPI / I2S,250,250,Robu.in / Robocraze / ElectronicsComp,INT8 TinyML inference (<1000 us) & UART CSV telemetry
+2,Power Monitor Module,INA219 Bidirectional Current/Power Breakout (0.1 Ohm shunt),1,I2C (0x40),180,180,Robu.in / Evelta,Bus mW logging -> derated runtime >= 24 h (tau = 0.85 * E / P)
+3,Optical PPG / Heart-Rate Sensor,MAX30102 Pulse Oximeter Breakout,1,I2C (0x57),190,190,Robu.in / Robocraze,AAMI Bland-Altman HR bias <= +-5 bpm (target -0.24 bpm)
+4,6-Axis Inertial Measurement Unit,MPU6050 (or BMI270 / ICM-20948) Breakout,1,I2C (0x68),160,160,Robu.in / Amazon India,IMU motion gating & ROM proxy (cuts MAE from 7.91 to <=1.0 bpm)
+5,Precision Skin Temperature Sensor,TMP117 (or MLX90614 / DS18B20) Breakout,1,I2C (0x48),650,650,Robu.in / Evelta / DigiKey India,Skin thermal baseline & bioheat safety bound (<=41 C)
+6,I2S MEMS Acoustic Microphone,INMP441 Omnidirectional I2S Mic Module,1,I2S (SCK/WS/SD),220,220,Robu.in / Robocraze,Joint crepitus RMS & dominant spectral frequency (Hz)
+7,LoRaWAN Transceiver Module,SX1262 865-867 MHz (IN865) Breakout + 868 MHz Antenna,1,SPI,850,850,Robu.in / Evelta / ThinkRobotics,72 h duty-cycle airtime <= 1.0% (model 0.952%)
+8,Battery Pack & Charger,3.7 V 400 mAh LiPo Cell + TP4056 USB-C Charger Board,1,JST-PH 2.0,320,320,Robu.in / QuartzComponents,Derated energy budget 0.85 * 1480 mWh = 1258 mWh
+9,Prototyping Kit,400-pt Breadboard + Silicone Jumper Wires + 4.7k Pull-up Resistors,1,N/A,280,280,Robu.in / Local Electronics,Clean shared 3.3 V I2C bus without brownout resets
+10,3D-Printed Wrist Orthosis (IITG Lab),PLA Filament (91 g dorsal-relief parametric STL),1,IITG FDM Lab,150,150,IITG Workshop / Fabrication Lab,Mass <= 95 g & visual fit on mannequin/wrist phantom
+11,Dry-EEG & Electrode Bench Add-on (Optional),OpenBCI / ADS1299 8-ch Front-End + Spring-Loaded Ag/AgCl Pins,1,SPI,6500,6500,IITG Bioinstrumentation Lab / Evelta,8 h dry-electrode contact impedance stability bench check
+12,UTM Peel Test Fixture (IITG Lab),Instron 5944 Grip Fixture + PDMS Micro-Suction Coupon,1,IITG Mech Testing Lab,0,0,IITG Central Instruments Facility,1000-cycle peel retention >= 1.0 N/cm^2 (model 2.453 N/cm^2)

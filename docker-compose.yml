@@ -1,0 +1,11 @@
+services:
+  ra-reproducibility-auditor:
+    build:
+      context: ..
+      dockerfile: 09_Reproducibility_Docker_and_Master_Test_Suite/Dockerfile
+    network_mode: none
+    read_only: false
+    volumes:
+      - ../:/opt/ra_phd_kit
+    working_dir: /opt/ra_phd_kit
+    command: ["python3", "09_Reproducibility_Docker_and_Master_Test_Suite/run_master_reproducibility_suite.py", "--verify-sums"]

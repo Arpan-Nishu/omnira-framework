@@ -1,0 +1,29 @@
+{
+  "title": "OmniRA & TeXPad: Phenotype-Coupled Rheumatoid Arthritis Engineering Software and Doctoral Manuscript Suite",
+  "upload_type": "software",
+  "description": "Offline HL7 FHIR R4 patient-data engine, TinyML wearable bench verification software, fold-isolated multi-omics/conformal prediction pipelines, NE Indian multi-target phytochemical ADMET/PINN screening, and TeXPad academic authoring suite developed for doctoral research in Biosciences and Bioengineering at IIT Guwahati.",
+  "creators": [
+    {
+      "name": "Nishu, Arpan",
+      "affiliation": "Department of Biosciences and Bioengineering, Indian Institute of Technology Guwahati, Guwahati 781039, Assam, India",
+      "orcid": "0000-0000-0000-0000"
+    },
+    {
+      "name": "Kishore, Nanda",
+      "affiliation": "Department of Chemical Engineering, Indian Institute of Technology Guwahati, Guwahati 781039, Assam, India",
+      "orcid": "0000-0000-0000-0000"
+    }
+  ],
+  "keywords": [
+    "Rheumatoid Arthritis",
+    "Edge Artificial Intelligence",
+    "TinyML",
+    "Similarity Network Fusion",
+    "Conformal Prediction",
+    "Physics-Informed Neural Networks",
+    "HL7 FHIR R4",
+    "Phytochemical Screening"
+  ],
+  "license": "MIT",
+  "access_right": "open"
+}

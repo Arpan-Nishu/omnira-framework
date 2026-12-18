@@ -1,0 +1,10 @@
+&general
+sys_name="RA_7Hub_MMPBSA",
+startframe=8001,
+endframe=10000,
+interval=20,
+forcefields="leaprc.protein.ff14SB,leaprc.gaff2",
+/
+&pb
+istrng=0.15, fillratio=4.0,
+/

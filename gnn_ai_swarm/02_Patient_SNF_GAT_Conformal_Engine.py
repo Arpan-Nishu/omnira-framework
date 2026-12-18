@@ -23,8 +23,9 @@ SEED = 2026
 np.random.seed(SEED)
 torch.manual_seed(SEED)
 
+import os
 BASE = Path(__file__).resolve().parent
-GEO_DIR = BASE.parent / "04_Public_Datasets_and_GitHub_Zenodo_Kit" / "class_A_public_archive" / "ncbi_geo"
+GEO_DIR = Path(os.environ.get("OMNIRA_GEO_DIR", str(BASE.parent / "datasets_and_benchmarks" / "class_A_public_archive" / "ncbi_geo")))
 OUT_DIR = BASE / "outputs"
 OUT_DIR.mkdir(parents=True, exist_ok=True)
 

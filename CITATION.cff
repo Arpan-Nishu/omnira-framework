@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this software in your research, please cite it using the metadata below."
+type: software
+title: "OmniRA Framework: Reproducible Computational, Wearable, and Graph Neural Network Suite for Rheumatoid Arthritis"
+version: 1.0.0
+license: MIT
+authors:
+  - family-names: Nishu
+    given-names: Arpan
+    affiliation: "Department of Biosciences and Bioengineering, Indian Institute of Technology Guwahati, Guwahati 781039, Assam, India"
+    email: n.arpan@iitg.ac.in
+abstract: "Open-source computational pipeline integrating public human Rheumatoid Arthritis transcriptomics (NCBI GEO), cardiac biosignal benchmarking (PhysioNet MIT-BIH), PyTorch graph neural networks (GraphPINN-GATv2 and inductive Patient-GAT), hybrid Quantum-Behaved Particle Swarm / Grey Wolf Optimization (QPSO-GWO), seven-hub OpenMM and GROMACS/gmx_MMPBSA molecular dynamics configurations, and ESP32-C3 hardware-bench verification."
+keywords:
+  - rheumatoid-arthritis
+  - reproducible-research
+  - graph-neural-networks
+  - molecular-dynamics
+  - openmm
+  - gromacs
+  - mmpbsa
+  - wearable-sensors
+  - conformal-prediction

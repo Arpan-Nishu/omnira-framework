@@ -1,0 +1,25 @@
+; 100 ps NVT Equilibration at 300 K (V-rescale thermostat)
+define                  = -DPOSRES
+integrator              = md
+nsteps                  = 50000
+dt                      = 0.002
+nstxout                 = 5000
+nstvout                 = 5000
+nstenergy               = 5000
+nstlog                  = 5000
+continuation            = no
+constraint_algorithm    = lincs
+constraints             = h-bonds
+cutoff-scheme           = Verlet
+rcoulomb                = 1.2
+rvdw                    = 1.2
+coulombtype             = PME
+tcoupl                  = V-rescale
+tc-grps                 = Protein_LIG Water_and_ions
+tau_t                   = 0.1     0.1
+ref_t                   = 300     300
+pcoupl                  = no
+pbc                     = xyz
+gen_vel                 = yes
+gen_temp                = 300
+gen_seed                = 2026

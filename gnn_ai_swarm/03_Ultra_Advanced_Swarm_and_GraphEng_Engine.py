@@ -22,7 +22,7 @@ from pathlib import Path
 import networkx as nx
 import numpy as np
 
-sys.path.insert(0, "/Users/arpannishu/.local/share/texpad")
+sys.path.insert(0, str(Path(__file__).resolve().parent))
 import graph_engineering as ge
 
 SEED = 2026

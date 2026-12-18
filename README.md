@@ -1,10 +1,10 @@
 # OmniRA Framework
 
 [![License: MIT](https://img.shields.io/badge/License-MIT-1B365D.svg)](LICENSE)
-[![OmniRA CI](https://github.com/arpannishu/omnira-framework/actions/workflows/ci.yml/badge.svg)](https://github.com/arpannishu/omnira-framework/actions/workflows/ci.yml)
-[![Colab: Real Human GEO + MIT-BIH](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/arpannishu/omnira-framework/blob/main/notebooks/01_Real_Human_GEO_and_MITBIH_PatientGAT_Colab.ipynb)
-[![Colab: GraphPINN + Swarm](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/arpannishu/omnira-framework/blob/main/notebooks/02_Molecular_GraphPINN_GATv2_and_QPSO_GWO_Swarm_Colab.ipynb)
-[![Colab: 7-Hub MD + MM-PBSA](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/arpannishu/omnira-framework/blob/main/notebooks/03_7Hub_100ns_OpenMM_GROMACS_MMPBSA_Colab_GPU.ipynb)
+[![OmniRA CI](https://github.com/Arpan-Nishu/omnira-framework/actions/workflows/ci.yml/badge.svg)](https://github.com/Arpan-Nishu/omnira-framework/actions/workflows/ci.yml)
+[![Colab: Real Human GEO + MIT-BIH](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Arpan-Nishu/omnira-framework/blob/main/notebooks/01_Real_Human_GEO_and_MITBIH_PatientGAT_Colab.ipynb)
+[![Colab: GraphPINN + Swarm](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Arpan-Nishu/omnira-framework/blob/main/notebooks/02_Molecular_GraphPINN_GATv2_and_QPSO_GWO_Swarm_Colab.ipynb)
+[![Colab: 7-Hub MD + MM-PBSA](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/Arpan-Nishu/omnira-framework/blob/main/notebooks/03_7Hub_100ns_OpenMM_GROMACS_MMPBSA_Colab_GPU.ipynb)
 [![Zenodo DOI](https://img.shields.io/badge/Zenodo%20DOI-pending%20first%20tagged%20release-475569.svg)](.zenodo.json)
 
 Open-source computational, wearable hardware-bench, Graph Neural Network (GNN), multi-objective swarm optimization, and explicit-water Molecular Dynamics (MD) codebase for Rheumatoid Arthritis (RA) detection, multi-cohort autoimmune validation, and multi-target phytochemical screening. Developed at the Department of Biosciences and Bioengineering, Indian Institute of Technology (IIT) Guwahati.

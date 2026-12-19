@@ -42,7 +42,7 @@ The `molecular_dynamics/` directory ships:
 
 | Component | Key Verified Metric | Evidence Class |
 |---|---|---|
-| Real human NCBI GEO (`GSE93272`, `GSE55235`, `GSE55457`, `GSE77298`, `GSE45291`) | `1,146` human samples; `Patient-GAT` Area Under the Receiver Operating Characteristic Curve (`AUROC`) `0.9375–1.0000` (`GSE45291` carries documented cross-batch caveat) | `[A]` Public human archive |
+| Real human NCBI GEO (`GSE93272`, `GSE55235`, `GSE55457`, `GSE77298`, `GSE45291`) | `1,146` human samples; within-cohort `Patient-GAT` AUROC `0.9375–1.0000`; **Synovial LOCO rank-harmonized mean `0.9723`** (`+0.0264` vs raw); honest whole-blood `GPL570↔GPL13158` transfer `0.4684` raw / `0.5327` rank | `[A]` Public human archive |
 | Real human PhysioNet MIT-BIH Arrhythmia Database (`100, 101, 106, 108, 119, 200`) | `12,502` annotated heartbeats; `+0.356` beats per minute bias, `0.700` beats per minute mean absolute error, `0.9973` leave-one-record-out AUROC | `[A]` Public human archive |
 | Molecular `GraphPINN-GATv2` (`1,247` phytochemical metabolites) | Unseen Murcko-scaffold test (`579` molecules, `0` shared scaffolds): 32-bit floating point `R² = 0.9411` (`RMSE = 0.2240` `pIC50`), 8-bit integer `R² = 0.9413` (`RMSE = 0.2236` `pIC50`, `3.721x` compression, `0.0%` thermodynamic violations) | `[C]` Deterministic computation |
 | Hybrid `QPSO-GWO` Swarm + 8-Agent DAG | `146` Pareto-optimal hardware configs (`3.95 mW`, `318.47 h`, `0.085%` LoRaWAN, `0.8837` sensitivity, `0` violations); `4/4` fault pruning, `0` `P2 -> P1` causal leaks | `[S]` Fixed-seed simulation (`seed = 2026`) |

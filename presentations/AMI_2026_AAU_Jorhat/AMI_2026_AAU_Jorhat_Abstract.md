@@ -2,9 +2,7 @@
 
 **Conference:** 67th Annual International Conference of Association of Microbiologists of India, 22nd – 24th December 2026, Assam Agricultural University, Jorhat, Assam, India  
 **Tagline:** Small Organisms. Big Solutions. One Shared Future  
-**Theme:** Microbiological Innovations at the One Health Interface for Sustainable Development  
 **Theme 9:** Artificial Intelligence in Microbiology, Bioprocesses and Bioeconomy  
-**Sub-Theme:** Machine learning in microbiome analysis  
 **Author:** Arpan Nishu, PhD Scholar, Department of Biosciences and Bioengineering, Indian Institute of Technology Guwahati (`n.arpan@iitg.ac.in`)
 
 ## Abstract
